@@ -141,7 +141,7 @@ a.click();
     formAction(formData);
   };
 
-  const formats = ["png", "jpeg", "gif", "webp", "bmp"];
+  const formats = ["png", "jpeg", "gif", "webp", "bmp", "ico"];
 
   const isConverting = pending;
 
